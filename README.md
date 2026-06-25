@@ -86,5 +86,5 @@ No build step, no dependencies.
 
 ## Author
 
-Hilal Ceren Lüleci
+Hülya Ceren Lüleci
 Frontend & Multimedia Application Development Intern at SEBİT
